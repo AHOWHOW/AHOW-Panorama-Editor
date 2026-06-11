@@ -1,0 +1,6 @@
+{
+  "name": "360 互動全景導覽編輯器",
+  "description": "一個全功能、高互動性的 360° 全景導覽編輯與播放平台。支援等距雙圓柱投影照片上傳、自訂多媒體資訊卡、YouTube 影片嵌入、純文字註釋，並能透過傳送門連結不同 360 場景，製作雙向交互穿梭效果，同時支援專案 JSON 檔案匯出與匯入。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
